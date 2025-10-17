@@ -1,0 +1,62 @@
+{
+  "productList": [
+    {
+      "productName": "car",
+      "category": "electronic",
+      "freshness": "brand new",
+      "price": 20000,
+      "comment": "new",
+      "id": "4dfd"
+    },
+    {
+      "productName": "banana",
+      "category": "fruits",
+      "freshness": "second hand",
+      "price": 123,
+      "comment": "new",
+      "id": "2503"
+    },
+    {
+      "id": "7642",
+      "productName": "bike",
+      "category": "electronic",
+      "freshness": "brand new",
+      "price": 12345678,
+      "comment": "new"
+    },
+    {
+      "id": "b3c2",
+      "productName": "auto",
+      "category": "electronic",
+      "freshness": "refurbished",
+      "price": 7658,
+      "comment": "new"
+    },
+    {
+      "id": "7479",
+      "productName": "apple",
+      "category": "fruits",
+      "freshness": "brand new",
+      "price": 100,
+      "comment": "good"
+    },
+    {
+      "productName": "bus",
+      "category": "electronic",
+      "freshness": "brand new",
+      "price": 55000,
+      "comment": "new",
+      "id": "84e6"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
